@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" fill="none">
+  <defs>
+    <linearGradient id="roll" x1="154" y1="208" x2="506" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9C5933"/><stop offset=".48" stop-color="#603820"/><stop offset="1" stop-color="#2D211A"/>
+    </linearGradient>
+    <linearGradient id="end" x1="416" y1="212" x2="551" y2="339" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CA7748"/><stop offset="1" stop-color="#573522"/>
+    </linearGradient>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(28)" patternUnits="userSpaceOnUse">
+      <path d="M0 0V8" stroke="#E3A078" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g stroke="#D1783A" stroke-opacity=".2" stroke-width="1">
+    <path d="M32 270H728M380 45V482" stroke-dasharray="3 7"/>
+    <circle cx="380" cy="270" r="185" stroke-dasharray="2 9"/>
+    <path d="M74 100h28m-14-14v28M654 422h28m-14-14v28"/>
+  </g>
+  <g transform="rotate(-13 360 270)">
+    <!-- A rolled sheet of uncured rubber compound -->
+    <path d="M180 190 443 190a74 74 0 0 1 0 148H180a74 74 0 0 1 0-148Z" fill="url(#roll)" stroke="#DA9569" stroke-opacity=".7" stroke-width="1.5"/>
+    <path d="M180 190h263a74 74 0 0 1 0 148H180a74 74 0 0 1 0-148Z" fill="url(#hatch)"/>
+    <ellipse cx="443" cy="264" rx="74" ry="74" fill="url(#end)" stroke="#E0A27C" stroke-opacity=".88" stroke-width="1.5"/>
+    <ellipse cx="443" cy="264" rx="39" ry="39" fill="#241A15" stroke="#E0A27C" stroke-opacity=".8"/>
+    <ellipse cx="443" cy="264" rx="23" ry="23" fill="#3A281D" stroke="#D1783A" stroke-opacity=".62"/>
+    <path d="M164 232c18-27 56-38 94-38h124m-214 90c17 23 48 36 90 36h106" stroke="#F1B18B" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+  <!-- Molded technical rubber profile -->
+  <g transform="translate(500 342)">
+    <path d="M0 66h42V34h20V10h28v24h20v32h36v72h-29v-42h-25v-27H57v27H29v42H0V66Z" fill="#75492F" stroke="#E2A27A" stroke-width="1.6"/>
+    <path d="M7 72h29V40h27V16h21v24h21v32h35" stroke="#F0BA96" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="4 5"/>
+    <path d="M11 92h23v34h16m61-34h18v34h15" stroke="#D1783A" stroke-opacity=".62" stroke-width="1"/>
+  </g>
+  <g stroke="#D1783A" stroke-width="1" stroke-opacity=".85">
+    <path d="M195 154h104l34 26M604 411h62l25 24"/>
+    <circle cx="333" cy="180" r="3" fill="#D1783A"/><circle cx="691" cy="435" r="3" fill="#D1783A"/>
+    <path d="M104 373h82m-82-5v10m82-10v10"/>
+  </g>
+  <g fill="#E7C3A8" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.1">
+    <text x="92" y="143">COMPOUND ROLL</text>
+    <text x="555" y="455">RUBBER PROFILE</text>
+    <text x="104" y="394" fill-opacity=".55">SCHEMATIC / 01</text>
+    <text x="599" y="117" fill-opacity=".55">MATERIAL STUDY</text>
+  </g>
+</svg>

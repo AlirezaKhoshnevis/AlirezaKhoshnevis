@@ -1,0 +1,17 @@
+# Alireza Khoshnevis — Portfolio
+
+This website is the professional portfolio of Alireza Khoshnevis, a polymer engineer based in Tehran, Iran.
+
+## Professional focus
+- Polymer and chemical engineering
+- Production leadership and quality control
+- Applied materials research and process optimization
+
+## Education
+- M.Sc. Polymer Engineering, Sharif University of Technology
+- B.Sc. Chemical Engineering, Petroleum University of Technology
+
+## Site map
+- `/` — bilingual portfolio (English and Persian)
+
+Dates marked SH use the Iranian Solar Hijri calendar. Project summaries are based on the owner-provided resume and are intentionally concise. Contact details should be taken only from the live portfolio after the owner has added them.
